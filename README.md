@@ -6,7 +6,7 @@ A compact emulation project featuring a C# ASP.NET backend for the MOS 6502 proc
 <img src="https://github.com/ArseniMokhau/RetroKomputer/assets/99400189/7c3508bd-2c10-4700-b610-74bd43d76edd.png" data-canonical-src="https://github.com/ArseniMokhau/RetroKomputer/assets/99400189/7c3508bd-2c10-4700-b610-74bd43d76edd.png" width="400" height="900" />\
 <br />
 <br />
-Main menu with options for program examples of different difficulty complexity:
+Main menu with options for program examples of different complexity:
 <br />
 <br />
 <img src="https://github.com/ArseniMokhau/RetroKomputer/assets/99400189/c1ce55a0-3d5c-43d6-9f75-ddcd45e06d6d.png" data-canonical-src="https://github.com/ArseniMokhau/RetroKomputer/assets/99400189/c1ce55a0-3d5c-43d6-9f75-ddcd45e06d6d.png" width="400" height="900" />\
